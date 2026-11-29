@@ -1,6 +1,19 @@
+#!/bin/bash
+
+# $@ expands to each argument separately.
 echo "All variables passed to the script: $@"
+
+# $* combines all arguments into a single string.
 echo "All variables passed: $*"
+
+# $0 contains the name or path used to invoke the script.
 echo "script name $0"
+
+# PWD contains the current working directory.
 echo "who is running $PWD"
+
+# HOME contains the current user's home directory.
 echo "home directory $HOME"
+
+# $$ contains the process ID of the current shell.
 echo "pid of script $$"
