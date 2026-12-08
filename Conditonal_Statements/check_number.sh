@@ -1,10 +1,10 @@
 #!/bin/bash
 
 Number=$1
-if ["$Number" -gt 1]; then
+if [ "$Number" -gt 0 ]; then
     echo "Positive Number"
-elif["$Number" -eq 0]; then
+elif [ "$Number" -eq 0 ]; then
     echo "Zero"
 else
     echo "Negitive number"
-if
+fi
