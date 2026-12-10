@@ -4,7 +4,7 @@ G="\e[32m"
 Y="\e[33m"
 N="\e[0m"
 
-logpath = "/var/log/practice.log"
+logpath="/var/log/practice.log"
 
 user=$(id -u)
 
