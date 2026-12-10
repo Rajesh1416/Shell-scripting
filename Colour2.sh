@@ -34,4 +34,5 @@ if [ $? -ne 0 ]; then
     dnf install python3 -y
     validate $? "python3"
 else
-   echo -e  "Python3 already exist ... $Y SKIPPING $N" 
+     echo -e  "Python3 already exist ... $Y SKIPPING $N" 
+fi
