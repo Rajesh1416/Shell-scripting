@@ -7,10 +7,10 @@ if [ $userid -ne 0 ]; then
     exit 1
 fi 
 
-dnf install mysql-server -y
+dnf install nodejs -y
 
 if [ $? -ne 0 ]; then
-    echo "ERROR:: Installing MySQL is failure"
+    echo "ERROR:: Installing nodejs is failure"
     exit 1
 else
     echo "Installation successfull"
