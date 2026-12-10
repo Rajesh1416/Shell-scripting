@@ -17,7 +17,7 @@ Validate(){
 }
 
 dnf install nginx -y
-validate $? "Nginx"
+Validate $? "Nginx"
 
 dnf install python3 -y
-VALIDATE $? "python3"
+Validate $? "python3"
