@@ -2,10 +2,10 @@
 
 userid=$(id -u)
 
-if [$userid -ne 0 ]; then
+if [ $userid -ne 0 ]; then
     echo "Error:: please run with root access"
     exit 1
-fi
+fi 
 
 dnf install mysql -y
 
