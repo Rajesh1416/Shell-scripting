@@ -1,23 +1,25 @@
 #!/bin/bash
 
-userid = $(id -u)
+USERID=$(id -u)
 
-if [ $userid -ne 0 ]; then
-    echo "Error:: login with root access"
-    exit 1
+if [ $USERID -ne 0 ]; then
+    echo "ERROR:: Please run this script with root privelege"
+    exit 1 # failure is other than 0
 fi
 
-Validate(){
+VALIDATE(){ # functions receive inputs through args just like shell script args
     if [ $1 -ne 0 ]; then
-        echo "Error:: Installation $2 is failure"
+        echo "ERROR:: Installing $2 is failure"
         exit 1
     else
-        echo "Error:: Installation is success"
+        echo "Installing $2 is SUCCESS"
     fi
 }
 
+
+
 dnf install nginx -y
-Validate $? "Nginx"
+VALIDATE $? "Nginx"
 
 dnf install python3 -y
-Validate $? "python3"
+VALIDATE $? "python3"
