@@ -26,7 +26,7 @@ validate(){
 for package in "$@"
 do
     dnf list installed $package &>>$logpath
-    if [ $? -ne 0]; then
+    if [ $? -ne 0 ]; then
         dnf install $package -y &>> $logpath
         validate $? "$package"
     else
