@@ -14,17 +14,19 @@ if [ $USERID -ne 0 ]; then
 fi
 
 validate(){
-    if[ $1 -ne 0 ]; then
+    if[ "$1" -ne 0 ]; then
         echo -e "Installing $2 is failure" | tee -a $logpath
         exit 1
     else
         echo -e "Installing $2 is successful" | tee -a $logpath
+    fi
 }
 
-for package in $@
+
+for package in "$@"
 do
     dnf list installed $package &>>$logpath
-    if [ -$? -ne 0]; then
+    if [ $? -ne 0]; then
         dnf install $package -y &>> $logpath
         validate $? "$package"
     else
