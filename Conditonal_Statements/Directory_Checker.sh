@@ -1,4 +1,6 @@
 #!/bin/bash
 
-read "Enter the path:: " path
+read -p "Enter the path:: " a
+ cd $a
+
 
