@@ -2,7 +2,8 @@
 
 read -p "Enter the path:: " a
 path=$a
-echo "$path"
+checker=$(cd /$path)
+echo "$checker"
 
 
 
