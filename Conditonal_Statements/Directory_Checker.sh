@@ -2,7 +2,7 @@
 
 read -p "Enter the path:: " a
 path=$a
-echo $path
+echo "$path"
 
 
 
